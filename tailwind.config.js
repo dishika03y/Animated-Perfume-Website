@@ -1,11 +1,27 @@
+import { MdLight } from "react-icons/md";
+
 /** @type {import('tailwindcss').Config} */
 export default {
+  darkMode: "class",
   content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
   theme: {
     extend: {
       colors: {
-        primary: "#aa6d6b",
-        brandDark: "#151616",
+        light: {
+          bg: "#FFF9F5",
+          primary: "#E4B7A0",
+          secondary: "#C89B7B",
+          text: "#2E2E2E",
+          hover: "#F2D5C4",
+        },
+        dark: {
+          bg: "#141010",
+          primary: "#D1A054",
+          secondary: "#7E5A6F",
+          text: "#F5EDE6",
+          secondaryText: "gray-700",
+          hover: "#E0C48F",
+        },
       },
 
       fontFamily: {
